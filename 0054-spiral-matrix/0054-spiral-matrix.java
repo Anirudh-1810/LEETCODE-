@@ -5,8 +5,8 @@ class Solution {
         List<Integer> li= new ArrayList<>();
 
 
-        while(top<=bottom && left<=right){
-            for(int i = left ;i<=right ;i++)
+        while(top<=bottom && left<=right){//jab tak top bottom sai or left right sai chota 
+            for(int i = left ;i<=right ;i++)//1,2,3
                 li.add(matrix[top][i]);
             top++;
             for(int j =top  ;j<=bottom ;j++)
