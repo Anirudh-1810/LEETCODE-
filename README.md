@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Anirudh-1810/LEETCODE-/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Anirudh-1810/LEETCODE-/tree/master/0027-remove-element) |
 | [0053-maximum-subarray](https://github.com/Anirudh-1810/LEETCODE-/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/Anirudh-1810/LEETCODE-/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/Anirudh-1810/LEETCODE-/tree/master/0055-jump-game) |
 | [0075-sort-colors](https://github.com/Anirudh-1810/LEETCODE-/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Anirudh-1810/LEETCODE-/tree/master/0088-merge-sorted-array) |
@@ -363,6 +364,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Anirudh-1810/LEETCODE-/tree/master/0054-spiral-matrix) |
 | [0657-robot-return-to-origin](https://github.com/Anirudh-1810/LEETCODE-/tree/master/0657-robot-return-to-origin) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/Anirudh-1810/LEETCODE-/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1518-water-bottles](https://github.com/Anirudh-1810/LEETCODE-/tree/master/1518-water-bottles) |
@@ -479,4 +481,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Anirudh-1810/LEETCODE-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0713-subarray-product-less-than-k](https://github.com/Anirudh-1810/LEETCODE-/tree/master/0713-subarray-product-less-than-k) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Anirudh-1810/LEETCODE-/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/Anirudh-1810/LEETCODE-/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
